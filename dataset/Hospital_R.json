@@ -1,0 +1,16 @@
+{
+	"name": "Hospital_R",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "onprem2adf_ls",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "MySqlTable",
+		"schema": [],
+		"typeProperties": {
+			"tableName": "`hospital`"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

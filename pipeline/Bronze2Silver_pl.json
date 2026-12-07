@@ -1,0 +1,219 @@
+{
+	"name": "Bronze2Silver_pl",
+	"properties": {
+		"activities": [
+			{
+				"name": "Generic",
+				"type": "DatabricksNotebook",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Users/manasj15@outlook.com/Generic"
+				},
+				"linkedServiceName": {
+					"referenceName": "dbx2adf_ls",
+					"type": "LinkedServiceReference"
+				}
+			},
+			{
+				"name": "Hospital",
+				"type": "DatabricksNotebook",
+				"dependsOn": [
+					{
+						"activity": "Generic",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Users/manasj15@outlook.com/Hospital_Transformation_prod"
+				},
+				"linkedServiceName": {
+					"referenceName": "dbx2adf_ls",
+					"type": "LinkedServiceReference"
+				}
+			},
+			{
+				"name": "Disease",
+				"type": "DatabricksNotebook",
+				"dependsOn": [
+					{
+						"activity": "Generic",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Users/manasj15@outlook.com/Disease_Transformation_prod"
+				},
+				"linkedServiceName": {
+					"referenceName": "dbx2adf_ls",
+					"type": "LinkedServiceReference"
+				}
+			},
+			{
+				"name": "Claims",
+				"type": "DatabricksNotebook",
+				"dependsOn": [
+					{
+						"activity": "Generic",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Users/manasj15@outlook.com/Claims_Transformation_prod"
+				},
+				"linkedServiceName": {
+					"referenceName": "dbx2adf_ls",
+					"type": "LinkedServiceReference"
+				}
+			},
+			{
+				"name": "Group",
+				"type": "DatabricksNotebook",
+				"dependsOn": [
+					{
+						"activity": "Generic",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Users/manasj15@outlook.com/Group_Transformation_prod"
+				},
+				"linkedServiceName": {
+					"referenceName": "dbx2adf_ls",
+					"type": "LinkedServiceReference"
+				}
+			},
+			{
+				"name": "Subgrp",
+				"type": "DatabricksNotebook",
+				"dependsOn": [
+					{
+						"activity": "Generic",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Users/manasj15@outlook.com/Subgrp_Transformation_prod"
+				},
+				"linkedServiceName": {
+					"referenceName": "dbx2adf_ls",
+					"type": "LinkedServiceReference"
+				}
+			},
+			{
+				"name": "Subscriber",
+				"type": "DatabricksNotebook",
+				"dependsOn": [
+					{
+						"activity": "Generic",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Users/manasj15@outlook.com/Subscriber_Transformation_prod"
+				},
+				"linkedServiceName": {
+					"referenceName": "dbx2adf_ls",
+					"type": "LinkedServiceReference"
+				}
+			},
+			{
+				"name": "Patient",
+				"type": "DatabricksNotebook",
+				"dependsOn": [
+					{
+						"activity": "Generic",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Users/manasj15@outlook.com/PatientRecords_Transformation_prod"
+				},
+				"linkedServiceName": {
+					"referenceName": "dbx2adf_ls",
+					"type": "LinkedServiceReference"
+				}
+			}
+		],
+		"annotations": [],
+		"lastPublishTime": "2026-12-03T05:52:36Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

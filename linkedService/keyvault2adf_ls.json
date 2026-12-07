@@ -1,0 +1,11 @@
+{
+	"name": "keyvault2adf_ls",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://optum-proj-vault.vault.azure.net/"
+		}
+	}
+}

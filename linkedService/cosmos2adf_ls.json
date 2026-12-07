@@ -1,0 +1,20 @@
+{
+	"name": "cosmos2adf_ls",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "CosmosDbMongoDbApi",
+		"typeProperties": {
+			"connectionString": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "keyvault2adf_ls",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "cosmos-conn-str"
+			},
+			"database": "optumcosmos_db",
+			"isServerVersionAbove32": false
+		}
+	}
+}

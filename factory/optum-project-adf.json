@@ -1,0 +1,16 @@
+{
+	"name": "optum-project-adf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "1c17dd95-1cbe-4d32-a3d0-4e57c9fd8d36",
+		"tenantId": "fa7a724a-5df7-478d-ab0f-2c07822d1575"
+	}
+}
