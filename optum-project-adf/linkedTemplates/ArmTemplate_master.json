@@ -1,0 +1,126 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "optum-project-adf"
+		},
+		"adls2adf_ls_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'adls2adf_ls'"
+		},
+		"blob2adf_ls_connectionString": {
+			"type": "secureString",
+			"metadata": "Secure string for 'connectionString' of 'blob2adf_ls'"
+		},
+		"dbx2adf_ls_accessToken": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accessToken' of 'dbx2adf_ls'"
+		},
+		"adls2adf_ls_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://optumadlstorage.dfs.core.windows.net/"
+		},
+		"cosmos2adf_ls_properties_typeProperties_connectionString_secretName": {
+			"type": "string",
+			"defaultValue": "cosmos-conn-str"
+		},
+		"cosmos2adf_ls_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "optumcosmos_db"
+		},
+		"dbx2adf_ls_properties_typeProperties_existingClusterId": {
+			"type": "string",
+			"defaultValue": "1128-160324-imcgn7a4"
+		},
+		"keyvault2adf_ls_properties_typeProperties_baseUrl": {
+			"type": "string",
+			"defaultValue": "https://optum-proj-vault.vault.azure.net/"
+		},
+		"onprem2adf_ls_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "localhost"
+		},
+		"onprem2adf_ls_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "optum_db"
+		},
+		"onprem2adf_ls_properties_typeProperties_username": {
+			"type": "string",
+			"defaultValue": "root"
+		},
+		"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+			"type": "string",
+			"defaultValue": "/subscriptions/9a18b3e0-688c-4d61-8ae9-7e9c8ef3418a/resourcegroups/mde-proj-rg/providers/Microsoft.DataFactory/factories/denis-proj-adf/integrationruntimes/denisintegrationRuntime"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "optum-project-adf_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"adls2adf_ls_accountKey": {
+						"value": "[parameters('adls2adf_ls_accountKey')]"
+					},
+					"blob2adf_ls_connectionString": {
+						"value": "[parameters('blob2adf_ls_connectionString')]"
+					},
+					"dbx2adf_ls_accessToken": {
+						"value": "[parameters('dbx2adf_ls_accessToken')]"
+					},
+					"adls2adf_ls_properties_typeProperties_url": {
+						"value": "[parameters('adls2adf_ls_properties_typeProperties_url')]"
+					},
+					"dbx2adf_ls_properties_typeProperties_existingClusterId": {
+						"value": "[parameters('dbx2adf_ls_properties_typeProperties_existingClusterId')]"
+					},
+					"keyvault2adf_ls_properties_typeProperties_baseUrl": {
+						"value": "[parameters('keyvault2adf_ls_properties_typeProperties_baseUrl')]"
+					},
+					"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+						"value": "[parameters('integrationRuntime1_properties_typeProperties_linkedInfo_resourceId')]"
+					},
+					"cosmos2adf_ls_properties_typeProperties_connectionString_secretName": {
+						"value": "[parameters('cosmos2adf_ls_properties_typeProperties_connectionString_secretName')]"
+					},
+					"cosmos2adf_ls_properties_typeProperties_database": {
+						"value": "[parameters('cosmos2adf_ls_properties_typeProperties_database')]"
+					},
+					"onprem2adf_ls_properties_typeProperties_server": {
+						"value": "[parameters('onprem2adf_ls_properties_typeProperties_server')]"
+					},
+					"onprem2adf_ls_properties_typeProperties_database": {
+						"value": "[parameters('onprem2adf_ls_properties_typeProperties_database')]"
+					},
+					"onprem2adf_ls_properties_typeProperties_username": {
+						"value": "[parameters('onprem2adf_ls_properties_typeProperties_username')]"
+					}
+				}
+			},
+			"dependsOn": []
+		}
+	]
+}

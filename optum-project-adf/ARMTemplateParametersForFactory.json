@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "optum-project-adf"
+		},
+		"adls2adf_ls_accountKey": {
+			"value": ""
+		},
+		"blob2adf_ls_connectionString": {
+			"value": ""
+		},
+		"dbx2adf_ls_accessToken": {
+			"value": ""
+		},
+		"adls2adf_ls_properties_typeProperties_url": {
+			"value": "https://optumadlstorage.dfs.core.windows.net/"
+		},
+		"cosmos2adf_ls_properties_typeProperties_connectionString_secretName": {
+			"value": "cosmos-conn-str"
+		},
+		"cosmos2adf_ls_properties_typeProperties_database": {
+			"value": "optumcosmos_db"
+		},
+		"dbx2adf_ls_properties_typeProperties_existingClusterId": {
+			"value": "1128-160324-imcgn7a4"
+		},
+		"keyvault2adf_ls_properties_typeProperties_baseUrl": {
+			"value": "https://optum-proj-vault.vault.azure.net/"
+		},
+		"onprem2adf_ls_properties_typeProperties_server": {
+			"value": "localhost"
+		},
+		"onprem2adf_ls_properties_typeProperties_database": {
+			"value": "optum_db"
+		},
+		"onprem2adf_ls_properties_typeProperties_username": {
+			"value": "root"
+		},
+		"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+			"value": "/subscriptions/9a18b3e0-688c-4d61-8ae9-7e9c8ef3418a/resourcegroups/mde-proj-rg/providers/Microsoft.DataFactory/factories/denis-proj-adf/integrationruntimes/denisintegrationRuntime"
+		}
+	}
+}
