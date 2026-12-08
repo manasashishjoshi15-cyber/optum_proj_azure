@@ -268,7 +268,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/Users/manasj15@outlook.com/optum_proj_azure/databricks pyspark scripts/Patient_Transformation_prod"
+							"notebookPath": "/Users/manasj15@outlook.com/optum_proj_azure/databricks pyspark scripts/PatientRecords_Transformation_prod"
 						},
 						"linkedServiceName": {
 							"referenceName": "dbx2adf_ls",
