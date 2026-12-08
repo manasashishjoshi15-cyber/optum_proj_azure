@@ -369,7 +369,7 @@
 			"properties": {
 				"activities": [
 					{
-						"name": "GoldTransformation",
+						"name": "Gold",
 						"type": "DatabricksNotebook",
 						"dependsOn": [],
 						"policy": {
@@ -381,7 +381,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/Users/manasj15@outlook.com/Gold_Transformation_prod"
+							"notebookPath": "/Users/manasj15@outlook.com/optum_proj_azure/databricks pyspark scripts/Gold_Transformation_prod"
 						},
 						"linkedServiceName": {
 							"referenceName": "dbx2adf_ls",
