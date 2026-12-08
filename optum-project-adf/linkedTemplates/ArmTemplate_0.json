@@ -155,7 +155,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/Users/manasj15@outlook.com/Generic"
+							"notebookPath": "/Users/manasj15@outlook.com/optum_proj_azure/databricks pyspark scripts/Generic"
 						},
 						"linkedServiceName": {
 							"referenceName": "dbx2adf_ls",
@@ -182,7 +182,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/Users/manasj15@outlook.com/Hospital_Transformation_prod"
+							"notebookPath": "/Users/manasj15@outlook.com/optum_proj_azure/databricks pyspark scripts/Hospital_Transformation_prod"
 						},
 						"linkedServiceName": {
 							"referenceName": "dbx2adf_ls",
@@ -209,7 +209,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/Users/manasj15@outlook.com/Disease_Transformation_prod"
+							"notebookPath": "/Users/manasj15@outlook.com/optum_proj_azure/databricks pyspark scripts/Disease_Transformation_prod"
 						},
 						"linkedServiceName": {
 							"referenceName": "dbx2adf_ls",
@@ -236,7 +236,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/Users/manasj15@outlook.com/Claims_Transformation_prod"
+							"notebookPath": "/Users/manasj15@outlook.com/optum_proj_azure/databricks pyspark scripts/Claims_Transformation_prod"
 						},
 						"linkedServiceName": {
 							"referenceName": "dbx2adf_ls",
@@ -263,7 +263,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/Users/manasj15@outlook.com/Group_Transformation_prod"
+							"notebookPath": "/Users/manasj15@outlook.com/optum_proj_azure/databricks pyspark scripts/Group_Transformation_prod"
 						},
 						"linkedServiceName": {
 							"referenceName": "dbx2adf_ls",
@@ -290,7 +290,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/Users/manasj15@outlook.com/Subgrp_Transformation_prod"
+							"notebookPath": "/Users/manasj15@outlook.com/optum_proj_azure/databricks pyspark scripts/Subgrp_Transformation_prod"
 						},
 						"linkedServiceName": {
 							"referenceName": "dbx2adf_ls",
@@ -317,7 +317,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/Users/manasj15@outlook.com/Subscriber_Transformation_prod"
+							"notebookPath": "/Users/manasj15@outlook.com/optum_proj_azure/databricks pyspark scripts/Subscriber_Transformation_prod"
 						},
 						"linkedServiceName": {
 							"referenceName": "dbx2adf_ls",
@@ -344,7 +344,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/Users/manasj15@outlook.com/PatientRecords_Transformation_prod"
+							"notebookPath": "/Users/manasj15@outlook.com/optum_proj_azure/databricks pyspark scripts/Patient_Transformation_prod"
 						},
 						"linkedServiceName": {
 							"referenceName": "dbx2adf_ls",
